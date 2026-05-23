@@ -1,0 +1,13 @@
+{
+  "name": "claude-settings-manager",
+  "version": "1.0.0",
+  "description": "Desktop app for managing Claude Code settings",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}
